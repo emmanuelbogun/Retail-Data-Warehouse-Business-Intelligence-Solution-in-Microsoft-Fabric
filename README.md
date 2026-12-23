@@ -151,7 +151,7 @@ transactional processing and duplicate prevention.
 Successfully committed batches are skipped when rerun,
 preventing duplicate business records.
 
- ![Initial Load](screenshots/04_initial_load.png) 
+ ![Initial Load](screenshots/04_02.png) 
  ![Idempotency](screenshots/10_idempotency.png) 
 
 ## Data Quality Framework
@@ -217,7 +217,7 @@ after completing the Fabric implementation.
 | Duplicate fact records | 0 |
 | Additional records after rerun | 0 |
 
-<!-- ![Reconciliation](screenshots/11_reconciliation.png) -->
+ ![Reconciliation](screenshots/11_reconciliation.png) 
 
 ## Repository Structure
 
