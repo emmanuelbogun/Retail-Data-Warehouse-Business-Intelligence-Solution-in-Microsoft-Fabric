@@ -70,7 +70,7 @@ flowchart TD
 ## Fabric Workspace
 
 <!-- Add screenshot after implementation -->
-<!-- ![Fabric Workspace](screenshots/01_workspace.png) -->
+![Fabric Workspace](screenshots/01_workspace.png) 
 
 ## Source Data
 
@@ -90,7 +90,7 @@ dimension changes.
 Batch 3 introduces additional transactions and
 intentional data quality errors.
 
-<!-- ![Source Files](screenshots/02_source_files.png) -->
+ ![Source Files](screenshots/02_source_files.png) 
 
 ## Warehouse Architecture
 
@@ -103,7 +103,7 @@ intentional data quality errors.
 | audit | Data quality and execution logs |
 | rpt | Reporting views and ETL procedure |
 
-<!-- ![Warehouse Schemas](screenshots/03_warehouse_schemas.png) -->
+ ![Warehouse Schemas](screenshots/03_warehouse_schemas.png) 
 
 ## Dimensional Modelling
 
@@ -127,21 +127,21 @@ Fact grain: one row per sales transaction.
 Product attribute corrections overwrite existing values
 without creating historical versions.
 
-<!-- ![SCD Type 1](screenshots/05_scd_type_1.png) -->
+ ![SCD Type 1](screenshots/05_scd_type_1.png) 
 
 ### SCD Type 2 - Store
 
 Store region changes create new dimension versions
 while retaining historical records and effective dates.
 
-<!-- ![SCD Type 2](screenshots/06_scd_type_2.png) -->
+ ![SCD Type 2](screenshots/06_scd_type_2.png) 
 
 ### SCD Type 6 - Customer
 
 Customer segment changes preserve historical segments
 while maintaining the latest segment across versions.
 
-<!-- ![SCD Type 6](screenshots/07_scd_type_6.png) -->
+ ![SCD Type 6](screenshots/07_scd_type_6.png) 
 
 ## Incremental and Idempotent ETL
 
@@ -151,8 +151,8 @@ transactional processing and duplicate prevention.
 Successfully committed batches are skipped when rerun,
 preventing duplicate business records.
 
-<!-- ![Initial Load](screenshots/04_initial_load.png) -->
-<!-- ![Idempotency](screenshots/10_idempotency.png) -->
+ ![Initial Load](screenshots/04_initial_load.png) 
+ ![Idempotency](screenshots/10_idempotency.png) 
 
 ## Data Quality Framework
 
@@ -169,8 +169,8 @@ Invalid sales records are quarantined.
 Critical integrity failures prevent the warehouse
 transaction from being committed.
 
-<!-- ![Data Quality](screenshots/08_data_quality.png) -->
-<!-- ![Rejected Records](screenshots/09_rejected_records.png) -->
+ ![Data Quality](screenshots/08_data_quality.png)
+ ![Rejected Records](screenshots/09_rejected_records.png) 
 
 ## Pipeline Orchestration
 
@@ -179,9 +179,9 @@ warehouse transformations and execution monitoring.
 
 The pipeline is designed to run daily at 06:00 UK time.
 
-<!-- ![Pipeline](screenshots/12_pipeline.png) -->
-<!-- ![Execution History](screenshots/13_pipeline_runs.png) -->
-<!-- ![Schedule](screenshots/14_pipeline_schedule.png) -->
+ ![Pipeline](screenshots/12_pipeline.png) 
+ ![Execution History](screenshots/13_pipeline_runs.png) 
+ ![Schedule](screenshots/14_pipeline_schedule.png) 
 
 ## Power BI Direct Lake
 
@@ -197,8 +197,8 @@ The report provides insights into:
 - Regional sales
 - Historical and current customer segments
 
-<!-- ![Semantic Model](screenshots/15_semantic_model.png) -->
-<!-- ![Dashboard](screenshots/16_powerbi_dashboard.png) -->
+ ![Semantic Model](screenshots/15_semantic_model.png) 
+ ![Dashboard](screenshots/16_powerbi_dashboard.png) 
 
 ## Expected Results
 
@@ -241,21 +241,6 @@ fabric-retail-data-warehouse/
 └── screenshots/
 ```
 
-## Reproducing the Project
-
-1. Create a Fabric-enabled workspace.
-2. Create the Warehouse and Lakehouse.
-3. Upload the supplied CSV datasets.
-4. Execute SQL scripts 01 to 03 in order.
-5. Configure the Data Pipeline.
-6. Load batches B01, B02 and B03 in order.
-7. Execute tests/verify.sql.
-8. Test SCD behaviour and idempotency.
-9. Configure the pipeline schedule.
-10. Create the Direct Lake semantic model and report.
-
-See the [implementation guide](docs/implementation-guide.pdf)
-for detailed instructions.
 
 ## Project Status and Limitations
 
