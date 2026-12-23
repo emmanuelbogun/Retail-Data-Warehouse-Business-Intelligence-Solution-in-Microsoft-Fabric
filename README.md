@@ -46,7 +46,7 @@ scalable and auditable data warehouse architecture.
 | T-SQL | ETL and data quality |
 | Python | Synthetic data generation |
 | Power BI | Semantic modelling and reporting |
-| GitHub | Version control and documentation |
+| GitHub | Documentation |
 
 ## Solution Architecture
 
@@ -237,8 +237,6 @@ fabric-retail-data-warehouse/
 │   └── 04_next_batch.sql
 ├── tests/
 │   └── verify.sql
-├── docs/
-│   └── implementation-guide.pdf
 └── screenshots/
 ```
 
