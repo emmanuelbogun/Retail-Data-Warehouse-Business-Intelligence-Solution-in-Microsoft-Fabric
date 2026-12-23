@@ -1,0 +1,1 @@
+SELECT TOP 1 b.BatchID,b.Folder,b.EffectiveDate FROM (SELECT 'B01' BatchID,'batch_01' Folder,'2026-01-01' EffectiveDate UNION ALL SELECT 'B02','batch_02','2026-01-02' UNION ALL SELECT 'B03','batch_03','2026-01-03') b WHERE NOT EXISTS (SELECT 1 FROM audit.LoadLog l WHERE l.BatchID=b.BatchID AND l.Status='SUCCESS') ORDER BY b.BatchID;
