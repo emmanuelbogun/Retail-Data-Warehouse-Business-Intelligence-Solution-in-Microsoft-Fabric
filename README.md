@@ -127,7 +127,8 @@ Fact grain: one row per sales transaction.
 Product attribute corrections overwrite existing values
 without creating historical versions.
 
- ![SCD Type 1](screenshots/05_scd_type_1.png) 
+![SCD Type 1](screenshots/05_scd_type_1_before.png) 
+![SCD Type 1](screenshots/05_scd_type_1.png) 
 
 ### SCD Type 2 - Store
 
