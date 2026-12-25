@@ -11,8 +11,8 @@ An end-to-end retail data engineering and analytics project
 designed using Microsoft Fabric.
 
 The project demonstrates the implementation of a layered
-data warehouse, dimensional modelling, Slowly Changing
-Dimensions, incremental ETL, automated data quality checks,
+data warehouse, dimensional modelling, slowly changing
+dimensions, incremental ETL, automated data quality checks,
 pipeline orchestration and Direct Lake reporting.
 
 ## Business Problem
